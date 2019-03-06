@@ -2,10 +2,10 @@
 
 **Tasks to be accomplished by the script:** 
 * Navigate to JIRA website and login successfully.
-* Fetch the required app name, ASIN etc. from the provided 'testdata.xlsx' sheet.
+* Fetch the required app name, ASIN etc. from the provided 'testData.xlsx' sheet.
 * Continue to execute the script until EPICs are created for all provided apps. 
 
-**Consumers of this script**:
+**Consumers of this script:**
 *Any member of the Compat-suite team who is assigned with the task of EPIC creation during the test planning phase can use this script.
 
 **Note**:
